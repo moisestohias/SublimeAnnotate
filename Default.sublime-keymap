@@ -1,0 +1,18 @@
+[
+    {
+        "keys": ["ctrl+alt+shift+a"],
+        "command": "annotate_add"
+    },
+    {
+        "keys": ["ctrl+alt+shift+e"],
+        "command": "annotate_edit"
+    },
+    {
+        "keys": ["ctrl+alt+shift+d"],
+        "command": "annotate_delete"
+    },
+    // {
+        // "keys": ["ctrl+shift+l"],
+        // "command": "annotate_list_all"
+    // }
+]

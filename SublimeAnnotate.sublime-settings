@@ -1,0 +1,19 @@
+{
+    // Scope for annotation highlighting (color scheme scope)
+    // Common scopes: region.yellow, region.red, region.green, region.blue, etc.
+    "annotation_scope": "region.yellow",
+    
+    // Gutter icon to display next to annotated lines
+    // Can be a built-in icon name, a path to a custom PNG, or "" to disable
+    "annotation_icon": "",
+    
+    // Automatically show popup when cursor moves onto an annotated region
+    "auto_show_popup": false,
+    
+    // Show popup when hovering over annotated text
+    "hover_show_popup": true,
+    
+    // Draw style for annotations
+    // Options: "underline" (solid underline), "squiggly" (squiggly underline), "fill" (background fill)
+    "draw_style": "underline"
+}

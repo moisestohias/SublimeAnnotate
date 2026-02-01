@@ -1,0 +1,22 @@
+[
+    {
+        "caption": "SublimeAnnotate: Add Annotation",
+        "command": "annotate_add"
+    },
+    {
+        "caption": "SublimeAnnotate: Edit Annotation",
+        "command": "annotate_edit"
+    },
+    {
+        "caption": "SublimeAnnotate: Delete Annotation",
+        "command": "annotate_delete"
+    },
+    {
+        "caption": "SublimeAnnotate: Show Annotation Popup",
+        "command": "annotate_show_popup"
+    },
+    {
+        "caption": "SublimeAnnotate: List All Annotations",
+        "command": "annotate_list_all"
+    }
+]
